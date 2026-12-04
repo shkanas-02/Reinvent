@@ -1,0 +1,35 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="rcFavBg" x1="2" y1="2" x2="34" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1B4D3E" />
+      <stop offset="100%" stop-color="#0B221C" />
+    </linearGradient>
+    <linearGradient id="rcFavGold" x1="12" y1="24" x2="27" y2="11" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C9A24B" />
+      <stop offset="100%" stop-color="#E7C673" />
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="34" height="34" rx="9" fill="url(#rcFavBg)" stroke="#C9A24B" stroke-opacity="0.55" stroke-width="1.25" />
+  <path
+    d="M10.5 24.5C7.6 19.6 9.1 12.6 15.1 9.8C18.3 8.3 21.8 8.6 24.5 10.3"
+    stroke="#FFFBF0"
+    stroke-opacity="0.9"
+    stroke-width="2.1"
+    stroke-linecap="round"
+  />
+  <path
+    d="M12.5 23.5L16.8 18.6L20.3 21L26.2 12.5"
+    stroke="url(#rcFavGold)"
+    stroke-width="2.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M21.4 12.5H26.2V17.3"
+    stroke="url(#rcFavGold)"
+    stroke-width="2.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="12.5" cy="23.5" r="2.1" fill="#C8694A" />
+</svg>
